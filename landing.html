@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>pilla saikumar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 80px;
+background:white;
+position:sticky;
+top:0;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#f74a98;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+nav a:hover{
+color:#f74aaf;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+min-height:90vh;
+}
+
+.hero-text{
+max-width:550px;
+}
+
+.hero-text h3{
+color:#f74a84;
+}
+
+.hero-text h1{
+font-size:48px;
+margin:10px 0;
+}
+
+.hero-text p{
+color:#666;
+line-height:1.7;
+margin-bottom:30px;
+}
+
+.btn{
+padding:12px 26px;
+border:none;
+border-radius:8px;
+background:#f74ab2;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-right:10px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#d13495;
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid #f74ac0;
+color:#f74a98;
+}
+
+.btn-outline:hover{
+background:#f74ab2;
+color:white;
+}
+
+/* IMAGE */
+
+.hero img{
+width:350px;
+border-radius:20px;
+}
+
+/* SECTION */
+
+section{
+padding:80px;
+text-align:center;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:40px;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.skill-card{
+background:white;
+padding:30px;
+width:250px;
+border-radius:14px;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+transition:.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+}
+
+/* PROJECTS */
+
+.projects{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.project{
+background:white;
+padding:25px;
+width:280px;
+border-radius:14px;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+}
+
+footer{
+background:#f74a9b;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img{
+margin-top:40px;
+}
+
+nav{
+padding:20px;
+}
+
+section{
+padding:50px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<div class="logo">pilla saikumar</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+
+<div class="hero-text">
+
+<h3>Hello 👋</h3>
+
+<h1>I’m PILLA SAIKUMAR</h1>
+
+<p>
+A passionate Web Developer skilled in creating modern,
+responsive, and user-friendly websites using HTML, CSS,
+and Python. I love turning ideas into beautiful digital experiences.
+</p>
+
+<button class="btn" onclick="document.getElementById('projects').scrollIntoView();">
+View Projects
+</button>
+
+<button class="btn btn-outline" onclick="document.getElementById('contact').scrollIntoView();">
+Contact Me
+</button>
+
+</div>
+
+<!-- CHANGE THIS IMAGE -->
+<img src=profile.png alt="Profile Picture">
+
+</div>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">What I Do</h2>
+
+<div class="skills">
+
+<div class="skill-card">
+<h3>Web Development</h3>
+<p>Build responsive and modern websites.</p>
+</div>
+
+<div class="skill-card">
+<h3>Python</h3>
+<p>Create automation scripts and applications.</p>
+</div>
+
+<div class="skill-card">
+<h3>UI Design</h3>
+<p>Design clean and attractive interfaces.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>To-Do List App</h3>
+<p>A task management app built using Python.</p>
+</div>
+
+<div class="project">
+<h3>Landing Page</h3>
+<p>Responsive landing page using HTML & CSS.</p>
+</div>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Personal portfolio showcasing my skills.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Get In Touch</h2>
+
+<p>Email: yourmail@gmail.com</p>
+<p>LinkedIn: linkedin.com/in/yourprofile</p>
+
+</section>
+
+
+<footer>
+
+© 2026 pilla saikumar | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
